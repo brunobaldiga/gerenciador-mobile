@@ -14,7 +14,7 @@ Abra a pasta do projeto no Android Studio, espere o Gradle sincronizar e clique 
 
 ## Diagrama do banco de dados
 
-![Diagrama entidade-relacionamento do MobileManager](./DER-MobileManager-simples.png)
+![Diagrama entidade-relacionamento do MobileManager](./diagrama.png)
 
 ## Vídeo do projeto
 
